@@ -1,1 +1,1 @@
-[License](https://github.com/rh-ecosystem-edge/ztp-pipeline-relocatable/blob/main/LICENSE)
+[Apache License 2.0](https://github.com/rh-ecosystem-edge/ztp-pipeline-relocatable/blob/main/LICENSE)
