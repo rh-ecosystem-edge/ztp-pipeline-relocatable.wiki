@@ -1,0 +1,1 @@
+[License](https://github.com/rh-ecosystem-edge/ztp-pipeline-relocatable/blob/main/LICENSE)
